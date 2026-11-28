@@ -39,6 +39,7 @@ async function generateSitemap(): Promise<void> {
   const abilities = database.getAllAbilities();
   const moves = database.getAllMoves();
   const types = database.getAllTypes();
+  const stats = database.getAllStats();
 
   const staticPages: SitemapUrl[] = [
     { url: `${BASE_URL}/` },
@@ -47,6 +48,7 @@ async function generateSitemap(): Promise<void> {
     { url: `${BASE_URL}/abilities.html` },
     { url: `${BASE_URL}/locations.html` },
     { url: `${BASE_URL}/items.html` },
+    { url: `${BASE_URL}/stats.html` },
   ];
 
   const monsterPages: SitemapUrl[] = monsters.map((monster) => ({
@@ -68,6 +70,12 @@ async function generateSitemap(): Promise<void> {
   }));
 
   const movesPages: SitemapUrl[] = moves.map((monster) => ({
+    url: `${BASE_URL}/moves/${encodeURIComponent(
+      monster.key
+    )}.html`,
+  }));
+
+  const statPages: SitemapUrl[] = stats.map((monster) => ({
     url: `${BASE_URL}/moves/${encodeURIComponent(
       monster.key
     )}.html`,

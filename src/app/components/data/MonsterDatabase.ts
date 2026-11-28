@@ -17,6 +17,7 @@ import { TagDictionary } from "./TagDictionary";
 import { Tag } from "./Tag";
 import { StatDictionary } from "./StatDictionary";
 import { Stat } from "./Stat";
+import { Stats } from "node:fs";
 
 interface Resistance {
     resistance: number;
@@ -234,6 +235,10 @@ export class MonsterDatabase {
 
   getAllTypes() : MonsterType[] {
     return Object.values(this.types);
+  }
+
+  getAllStats() : Stat[] {
+    return Object.values(this.stats);
   }
 
   getAllTypeKeys() : string[] {
