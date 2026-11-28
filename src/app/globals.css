@@ -32,5 +32,11 @@ body {
   margin: 0;
 }
 
+.div-link {
+  display: block;          /* Ensures the link wraps the block element properly */
+  color: inherit;          /* Prevents default blue/purple link text colors */
+  text-decoration: none;   /* Removes the default underline */
+}
+
 
 

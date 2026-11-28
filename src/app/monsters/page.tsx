@@ -9,6 +9,7 @@ import { MonsterDatabase } from "../components/data/MonsterDatabase";
 import monsters from '../../../public/data/monsters.json'
 import NavBar from "../components/ui/navbar";
 import { Breadcrumbs } from "../components/ui/BreadCrumbs";
+import MonsterBrowser from "../components/ui/MonsterBrowser";
 
 
 
@@ -31,7 +32,8 @@ export default function MonstersPage() {
                     ]}
                   />
         <h1>Monsters - {m.length}</h1>
-        <MonsterGrid monsters={m}/>
+      { /* <MonsterGrid monsters={m}/> */ }
+        <MonsterBrowser/>
       
     </div>
   );

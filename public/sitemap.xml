@@ -19,6 +19,9 @@
     <loc>https://novarangers.com/items.html</loc>
   </url>
   <url>
+    <loc>https://novarangers.com/stats.html</loc>
+  </url>
+  <url>
     <loc>https://novarangers.com/monsters/Alshocka.html</loc>
   </url>
   <url>
@@ -562,7 +565,7 @@
     <loc>https://novarangers.com/monsters/Zenkong.html</loc>
   </url>
   <url>
-    <loc>https://novarangers.com/monsters/AxoPrevo.html</loc>
+    <loc>https://novarangers.com/monsters/Axling.html</loc>
   </url>
   <url>
     <loc>https://novarangers.com/monsters/Axowarry.html</loc>
@@ -575,6 +578,15 @@
   </url>
   <url>
     <loc>https://novarangers.com/monsters/Cloudrake.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Molehog.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Quilljet.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Drillzer.html</loc>
   </url>
   <url>
     <loc>https://novarangers.com/monsters/Pinefawn.html</loc>
@@ -617,6 +629,87 @@
   </url>
   <url>
     <loc>https://novarangers.com/monsters/Toxikage.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Stego.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Nimbusaur.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Fuzzfly.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Flutterwing.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Dreadguard.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Squabbit.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Legionhare.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Barba.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Barbosa.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Sancada.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Scarabust.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Camdune.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Camirage.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Crustal.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/cactyke.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Scoprout.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Oranagi.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Hammerpult.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Landshark.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Ferralisk.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Psyteor.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Porcelung.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Ceralung.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Gorgite.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Veilora.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Belial.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Belgoyle.html</loc>
   </url>
   <url>
     <loc>https://novarangers.com/monsters/Lupup.html</loc>
@@ -664,103 +757,19 @@
     <loc>https://novarangers.com/monsters/Serulph.html</loc>
   </url>
   <url>
-    <loc>https://novarangers.com/monsters/Stego.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Nimbusaur.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Fuzzfly.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Flutterwing.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Dreadguard.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Squabbit.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Legionhare.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Barba.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Barbosa.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Belial.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Belgoyle.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Sancada.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Scarabust.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Camdune.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Camirage.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Oranagi.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Porcelung.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Ceralung.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Rockrab.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/cactyke.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Scoprout.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Molehog.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Drillzer.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Quilljet.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Hammerpult.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Landshark2.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Ferralisk.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/Psyteor.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/CaveLegendary.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/monsters/LabLegendary.html</loc>
-  </url>
-  <url>
     <loc>https://novarangers.com/monsters/Sylphawn.html</loc>
   </url>
   <url>
-    <loc>https://novarangers.com/monsters/Gorgite.html</loc>
+    <loc>https://novarangers.com/monsters/Exadozer.html</loc>
   </url>
   <url>
-    <loc>https://novarangers.com/monsters/Veilora.html</loc>
+    <loc>https://novarangers.com/monsters/Pharubis.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Corallian.html</loc>
+  </url>
+  <url>
+    <loc>https://novarangers.com/monsters/Syberas.html</loc>
   </url>
   <url>
     <loc>https://novarangers.com/types/Bug.html</loc>
@@ -850,6 +859,9 @@
     <loc>https://novarangers.com/abilities/prankster.html</loc>
   </url>
   <url>
+    <loc>https://novarangers.com/abilities/rockhead.html</loc>
+  </url>
+  <url>
     <loc>https://novarangers.com/abilities/guts.html</loc>
   </url>
   <url>
@@ -893,9 +905,6 @@
   </url>
   <url>
     <loc>https://novarangers.com/abilities/swiftswim.html</loc>
-  </url>
-  <url>
-    <loc>https://novarangers.com/abilities/rockhead.html</loc>
   </url>
   <url>
     <loc>https://novarangers.com/moves/GroundSlam.html</loc>
