@@ -115,7 +115,9 @@
       ],
       "tuxemonLink": "",
       "title": "Static Llama",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Voltcaya": {
       "monsterKey": "Voltcaya",
@@ -233,7 +235,9 @@
       ],
       "tuxemonLink": "",
       "title": "Static Llama",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Voltpaca": {
       "monsterKey": "Voltpaca",
@@ -351,7 +355,9 @@
       ],
       "tuxemonLink": "",
       "title": "Static Llama",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Ignilob": {
       "monsterKey": "Ignilob",
@@ -469,7 +475,9 @@
       ],
       "tuxemonLink": "",
       "title": "Steam Lobster",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Cindclaw": {
       "monsterKey": "Cindclaw",
@@ -587,7 +595,9 @@
       ],
       "tuxemonLink": "",
       "title": "Steam Lobster",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Cindcannon": {
       "monsterKey": "Cindcannon",
@@ -705,7 +715,9 @@
       ],
       "tuxemonLink": "",
       "title": "Steam Lobster",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Lapiseal": {
       "monsterKey": "Lapiseal",
@@ -828,7 +840,9 @@
       ],
       "tuxemonLink": "",
       "title": "Rock Seal",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Lapisula": {
       "monsterKey": "Lapisula",
@@ -951,7 +965,9 @@
       ],
       "tuxemonLink": "",
       "title": "Rock Seal",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Lapislion": {
       "monsterKey": "Lapislion",
@@ -1074,7 +1090,9 @@
       ],
       "tuxemonLink": "",
       "title": "Rock Seal",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Jaylet": {
       "monsterKey": "Jaylet",
@@ -1180,7 +1198,9 @@
       ],
       "tuxemonLink": "",
       "title": "Blue Jay",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Jinxlet": {
       "monsterKey": "Jinxlet",
@@ -1286,7 +1306,9 @@
       ],
       "tuxemonLink": "",
       "title": "Blue Jay",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Cobaltalon": {
       "monsterKey": "Cobaltalon",
@@ -1392,7 +1414,9 @@
       ],
       "tuxemonLink": "",
       "title": "Blue Jay",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Flitbat": {
       "monsterKey": "Flitbat",
@@ -1507,7 +1531,9 @@
       ],
       "tuxemonLink": "",
       "title": "Flame Bat",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Noctiflare": {
       "monsterKey": "Noctiflare",
@@ -1622,7 +1648,9 @@
       ],
       "tuxemonLink": "",
       "title": "Flame Bat",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Volcaroost": {
       "monsterKey": "Volcaroost",
@@ -1737,7 +1765,9 @@
       ],
       "tuxemonLink": "",
       "title": "Flame Bat",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Rockitten": {
       "monsterKey": "Rockitten",
@@ -1853,7 +1883,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Rockitten",
       "title": "Rock Kat",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Boulynx": {
       "monsterKey": "Boulynx",
@@ -1965,7 +1997,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Rockat",
       "title": "Rock Kat",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Rockat": {
       "monsterKey": "Rockat",
@@ -2077,7 +2111,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Jemuar",
       "title": "Rock Kat",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Delichick": {
       "monsterKey": "Delichick",
@@ -2194,7 +2230,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Delichick",
       "title": "Misty Crane",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Herotint": {
       "monsterKey": "Herotint",
@@ -2311,7 +2349,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Herotint",
       "title": "Misty Crane",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Azuron": {
       "monsterKey": "Azuron",
@@ -2428,7 +2468,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Azuron",
       "title": "Misty Crane",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Felichick": {
       "monsterKey": "Felichick",
@@ -2549,7 +2591,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Delichick",
       "title": "Fighting Crane",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Feerotint": {
       "monsterKey": "Feerotint",
@@ -2670,7 +2714,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Herotint",
       "title": "Fighting Crane",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Blancron": {
       "monsterKey": "Blancron",
@@ -2791,7 +2837,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Blancron",
       "title": "Fighting Crane",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Lambert": {
       "monsterKey": "Lambert",
@@ -2926,7 +2974,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Lambert",
       "title": "Grove Seedling",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Legko": {
       "monsterKey": "Legko",
@@ -3061,7 +3111,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Legko",
       "title": "Grove Snake",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Moloch": {
       "monsterKey": "Moloch",
@@ -3196,7 +3248,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Moloch",
       "title": "Grove Guardian",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sprigot": {
       "monsterKey": "Sprigot",
@@ -3311,7 +3365,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Lambert",
       "title": "Corrupted Root",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Wiltvine": {
       "monsterKey": "Wiltvine",
@@ -3426,7 +3482,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Legko",
       "title": "Corrupted Root",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Hemlurk": {
       "monsterKey": "Hemlurk",
@@ -3541,7 +3599,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Moloch",
       "title": "Corrupted Root",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Rocksnek": {
       "monsterKey": "Rocksnek",
@@ -3641,7 +3701,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Constorch",
       "title": "Magma Snake",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Rockobra": {
       "monsterKey": "Rockobra",
@@ -3741,7 +3803,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Titannon",
       "title": "Magma Snake",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Budaye": {
       "monsterKey": "Budaye",
@@ -3851,7 +3915,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Budaye",
       "title": "Friendly Lemur",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Frondly": {
       "monsterKey": "Frondly",
@@ -3961,7 +4027,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Frondly",
       "title": "Friendly Lemur",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Larvug": {
       "monsterKey": "Larvug",
@@ -4057,7 +4125,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Merlicun",
       "title": "Ancient Larva",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Firomenis": {
       "monsterKey": "Firomenis",
@@ -4165,7 +4235,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Firomenis",
       "title": "Ancient Moth",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Ardy": {
       "monsterKey": "Ardy",
@@ -4276,7 +4348,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Aardorn",
       "title": "Quick Aardvark",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Aard": {
       "monsterKey": "Aard",
@@ -4387,7 +4461,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Aardorn",
       "title": "Quick Aardvark",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Grubane": {
       "monsterKey": "Grubane",
@@ -4486,7 +4562,9 @@
       ],
       "tuxemonLink": "",
       "title": "Corrupted Weaver",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Veiloon": {
       "monsterKey": "Veiloon",
@@ -4585,7 +4663,9 @@
       ],
       "tuxemonLink": "",
       "title": "Corrupted Coccoon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Silkshade": {
       "monsterKey": "Silkshade",
@@ -4684,7 +4764,9 @@
       ],
       "tuxemonLink": "",
       "title": "Corrupted Butterfly",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Dreadrone": {
       "monsterKey": "Dreadrone",
@@ -4783,7 +4865,9 @@
       ],
       "tuxemonLink": "",
       "title": "Corrupted Drone",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Chardy": {
       "monsterKey": "Chardy",
@@ -4902,7 +4986,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Aardorn",
       "title": "Flame Aardvark",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Chaard": {
       "monsterKey": "Chaard",
@@ -5021,7 +5107,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Aardorn",
       "title": "Flame Aardvark",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Dreed": {
       "monsterKey": "Dreed",
@@ -5144,7 +5232,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Chloragon",
       "title": "Seed Lizard",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Drout": {
       "monsterKey": "Drout",
@@ -5267,7 +5357,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Sapragon",
       "title": "Seed Lizard",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Dragalia": {
       "monsterKey": "Dragalia",
@@ -5390,7 +5482,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Dragarbor",
       "title": "Seed Lizard",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Chillimp": {
       "monsterKey": "Chillimp",
@@ -5490,7 +5584,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Chillimp",
       "title": "Abominable Snowman",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Cheti": {
       "monsterKey": "Cheti",
@@ -5590,7 +5686,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Snowrilla",
       "title": "Abominable Snowman",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Boltnu": {
       "monsterKey": "Boltnu",
@@ -5706,7 +5804,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Boltnu",
       "title": "Repair Construct",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Zagon": {
       "monsterKey": "Zagon",
@@ -5822,7 +5922,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Exclawvate",
       "title": "Repair Construct",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Drashimi": {
       "monsterKey": "Drashimi",
@@ -5941,7 +6043,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Drashimi",
       "title": "Sushi Dog",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Drushi": {
       "monsterKey": "Drushi",
@@ -6060,7 +6164,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Tsushimi",
       "title": "Sushi Dog",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Dragami": {
       "monsterKey": "Dragami",
@@ -6183,7 +6289,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Tobishimi",
       "title": "Sushi Dog",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Metesaur": {
       "monsterKey": "Metesaur",
@@ -6287,7 +6395,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Metesaur",
       "title": "Winged Meteor",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Meteodactly": {
       "monsterKey": "Meteodactly",
@@ -6391,7 +6501,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Qetzlrokilus",
       "title": "Winged Meteor",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Snock": {
       "monsterKey": "Snock",
@@ -6498,7 +6610,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Snock",
       "title": "Costumed Dragon",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Pythock": {
       "monsterKey": "Pythock",
@@ -6605,7 +6719,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Pythock",
       "title": "Costumed Dragon",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Seltek": {
       "monsterKey": "Seltek",
@@ -6701,7 +6817,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Selket",
       "title": "Rock Scorpion",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Selmatek": {
       "monsterKey": "Selmatek",
@@ -6797,7 +6915,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Selmatek",
       "title": "Rock Scorpion",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Agnite": {
       "monsterKey": "Agnite",
@@ -6920,7 +7040,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Agnite",
       "title": "Flame Lizard",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Agnidon": {
       "monsterKey": "Agnidon",
@@ -7043,7 +7165,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Agnidon",
       "title": "Flame Lizard",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Agnigon": {
       "monsterKey": "Agnigon",
@@ -7166,7 +7290,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Agnigon",
       "title": "Flame Lizard",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Mewnuk": {
       "monsterKey": "Mewnuk",
@@ -7276,7 +7402,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Memnomnom",
       "title": "Pride Cub",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Miaownolith": {
       "monsterKey": "Miaownolith",
@@ -7398,7 +7526,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Miaownolith",
       "title": "Pride Sentinel",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Pyraminx": {
       "monsterKey": "Pyraminx",
@@ -7496,7 +7626,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Pyraminx",
       "title": "Pride Matriach",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Pyrominx": {
       "monsterKey": "Pyrominx",
@@ -7598,7 +7730,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Criniotherme",
       "title": "Pride Hunter",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Bigfin": {
       "monsterKey": "Bigfin",
@@ -7682,7 +7816,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Bigfin",
       "title": "Island Whale",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Sharpfin": {
       "monsterKey": "Sharpfin",
@@ -7766,7 +7902,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Sharpfin",
       "title": "Weed Shark",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Grintot": {
       "monsterKey": "Grintot",
@@ -7867,7 +8005,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Grubble",
       "title": "Rock Eater",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Grinflare": {
       "monsterKey": "Grinflare",
@@ -7969,7 +8109,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Gringite",
       "title": "Rock Eater",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Grinshock": {
       "monsterKey": "Grinshock",
@@ -8071,7 +8213,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Gracklin",
       "title": "Rock Eater",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Pondive": {
       "monsterKey": "Pondive",
@@ -8173,7 +8317,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Pondive",
       "title": "Pond Beetle",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Divurf": {
       "monsterKey": "Divurf",
@@ -8275,7 +8421,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Divurf",
       "title": "Pond Beetle",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Medikit": {
       "monsterKey": "Medikit",
@@ -8358,7 +8506,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Medipup",
       "title": "Nurse Cat",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Doctsy": {
       "monsterKey": "Doctsy",
@@ -8441,7 +8591,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Doctsky",
       "title": "Nurse Cat",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Foillet": {
       "monsterKey": "Foillet",
@@ -8549,7 +8701,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Foilett",
       "title": "Steel Swan",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Swanfoil": {
       "monsterKey": "Swanfoil",
@@ -8657,7 +8811,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Swanfoil",
       "title": "Steel Swan",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Bumbulus": {
       "monsterKey": "Bumbulus",
@@ -8757,7 +8913,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Bumbulus",
       "title": "Cloud Wisp",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Nimbulus": {
       "monsterKey": "Nimbulus",
@@ -8857,7 +9015,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Nimbulex",
       "title": "Cloud Wisp",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Tadcool": {
       "monsterKey": "Tadcool",
@@ -8949,7 +9109,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Tadcool",
       "title": "Frozen Tadpole",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Fribbit": {
       "monsterKey": "Fribbit",
@@ -9041,7 +9203,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Fribbit",
       "title": "Frozen Frog",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Millil": {
       "monsterKey": "Millil",
@@ -9137,7 +9301,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Millilil",
       "title": "Sneaky Millipede",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Millisting": {
       "monsterKey": "Millisting",
@@ -9233,7 +9399,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Millisting",
       "title": "Sneaky Millipede",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Kelpup": {
       "monsterKey": "Kelpup",
@@ -9333,7 +9501,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Weedsea",
       "title": "Living Seaweed",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Reefrond": {
       "monsterKey": "Reefrond",
@@ -9433,7 +9603,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Weedlantis",
       "title": "Living Seaweed",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Waysprite": {
       "monsterKey": "Waysprite",
@@ -9541,7 +9713,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Waysprite",
       "title": "Snowflake",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Agnesnow": {
       "monsterKey": "Agnesnow",
@@ -9645,7 +9819,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Angesnow",
       "title": "Snow Angel",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Seraphice": {
       "monsterKey": "Seraphice",
@@ -9749,7 +9925,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Seraphice",
       "title": "Snow Angel",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Demisnow": {
       "monsterKey": "Demisnow",
@@ -9857,7 +10035,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Demosnow",
       "title": "Snow Imp",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Lucifice": {
       "monsterKey": "Lucifice",
@@ -9965,7 +10145,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Lucifice",
       "title": "Snow Demon",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Potturney": {
       "monsterKey": "Potturney",
@@ -10056,7 +10238,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Potturmeist",
       "title": "Urn Spirit",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Potturmeist": {
       "monsterKey": "Potturmeist",
@@ -10147,7 +10331,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Potturney",
       "title": "Urn Spirit",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Polyrock": {
       "monsterKey": "Polyrock",
@@ -10243,7 +10429,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Polyrock",
       "title": "Rock Pupil",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Tweesher": {
       "monsterKey": "Tweesher",
@@ -10354,7 +10542,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Tweesher",
       "title": "Frosty Hatchling",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Heronquak": {
       "monsterKey": "Heronquak",
@@ -10465,7 +10655,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Heronquak",
       "title": "Frosty Heron",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Eaglace": {
       "monsterKey": "Eaglace",
@@ -10580,7 +10772,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Eaglace",
       "title": "Frosty Eagle",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Stonifly": {
       "monsterKey": "Stonifly",
@@ -10683,7 +10877,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Stonifly",
       "title": "Mosquito Fossil",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Cocrune": {
       "monsterKey": "Cocrune",
@@ -10786,7 +10982,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Cocrune",
       "title": "Mosquito Fossil",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Runesquito": {
       "monsterKey": "Runesquito",
@@ -10889,7 +11087,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Runesquito",
       "title": "Mosquito Fossil",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sparepple": {
       "monsterKey": "Sparepple",
@@ -11001,7 +11201,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Sparepple",
       "title": "Acorn Ronin",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Samurepple": {
       "monsterKey": "Samurepple",
@@ -11113,7 +11315,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Samurepple",
       "title": "Acorn Ronin",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Forturtle": {
       "monsterKey": "Forturtle",
@@ -11200,7 +11404,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Forturtle",
       "title": "Prophet Tortoise",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Prophetoise": {
       "monsterKey": "Prophetoise",
@@ -11312,7 +11518,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Prophetoise",
       "title": "Prophet Tortoise",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "SLichen": {
       "monsterKey": "SLichen",
@@ -11400,7 +11608,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Slichen",
       "title": "Cave Slime",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Glombroc": {
       "monsterKey": "Glombroc",
@@ -11488,7 +11698,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Glombroc",
       "title": "Cave Slime",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Uneye": {
       "monsterKey": "Uneye",
@@ -11564,7 +11776,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Uneye",
       "title": "Watcher",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Lendos": {
       "monsterKey": "Lendos",
@@ -11640,7 +11854,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Lendos",
       "title": "Watcher",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Boldersaur": {
       "monsterKey": "Boldersaur",
@@ -11748,7 +11964,9 @@
       ],
       "tuxemonLink": "",
       "title": "Boulder Dino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Fracture": {
       "monsterKey": "Fracture",
@@ -11856,7 +12074,9 @@
       ],
       "tuxemonLink": "",
       "title": "Boulder Dino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Mantite": {
       "monsterKey": "Mantite",
@@ -11960,7 +12180,9 @@
       ],
       "tuxemonLink": "",
       "title": "Deadly Mantis",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Galvascythe": {
       "monsterKey": "Galvascythe",
@@ -12064,7 +12286,9 @@
       ],
       "tuxemonLink": "",
       "title": "Deadly Mantis",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Mantobo": {
       "monsterKey": "Mantobo",
@@ -12164,7 +12388,9 @@
       ],
       "tuxemonLink": "",
       "title": "Frozen Mantis",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Glaciascythe": {
       "monsterKey": "Glaciascythe",
@@ -12264,7 +12490,9 @@
       ],
       "tuxemonLink": "",
       "title": "Frozen Mantis",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Swampu": {
       "monsterKey": "Swampu",
@@ -12360,7 +12588,9 @@
       ],
       "tuxemonLink": "",
       "title": "Bog Dog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Swamploom": {
       "monsterKey": "Swamploom",
@@ -12456,7 +12686,9 @@
       ],
       "tuxemonLink": "",
       "title": "Bog Dog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Blazu": {
       "monsterKey": "Blazu",
@@ -12567,7 +12799,9 @@
       ],
       "tuxemonLink": "",
       "title": "Magma Dog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Blazloom": {
       "monsterKey": "Blazloom",
@@ -12678,7 +12912,9 @@
       ],
       "tuxemonLink": "",
       "title": "Magma Dog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Shockshrew": {
       "monsterKey": "Shockshrew",
@@ -12778,7 +13014,9 @@
       ],
       "tuxemonLink": "",
       "title": "Electric Porcupine",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Shockupine": {
       "monsterKey": "Shockupine",
@@ -12878,7 +13116,9 @@
       ],
       "tuxemonLink": "",
       "title": "Electric Porcupine",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Cindshrew": {
       "monsterKey": "Cindshrew",
@@ -12993,7 +13233,9 @@
       ],
       "tuxemonLink": "",
       "title": "Flaming Porcupine",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Cindipine": {
       "monsterKey": "Cindipine",
@@ -13108,7 +13350,9 @@
       ],
       "tuxemonLink": "",
       "title": "Flaming Porcupine",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Xylofish": {
       "monsterKey": "Xylofish",
@@ -13216,7 +13460,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Xylocarp",
       "title": "Xylophone Fish",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "BloatFish": {
       "monsterKey": "BloatFish",
@@ -13311,7 +13557,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Shnark",
       "title": "Zombie Shark",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Giraflux": {
       "monsterKey": "Giraflux",
@@ -13418,7 +13666,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mud Giraffe",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Giralisk": {
       "monsterKey": "Giralisk",
@@ -13525,7 +13775,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mud Giraffe",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Mauai": {
       "monsterKey": "Mauai",
@@ -13623,7 +13875,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Mauai",
       "title": "Scheming Advisor",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Medushock": {
       "monsterKey": "Medushock",
@@ -13719,7 +13973,9 @@
       ],
       "tuxemonLink": "",
       "title": "Sparking Jellyfish",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Medusting": {
       "monsterKey": "Medusting",
@@ -13815,7 +14071,9 @@
       ],
       "tuxemonLink": "",
       "title": "Sparking Jellyfish",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Baoby": {
       "monsterKey": "Baoby",
@@ -13906,7 +14164,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Baoby",
       "title": "Dowsing Giraffe",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Baobaraffe": {
       "monsterKey": "Baobaraffe",
@@ -13997,7 +14257,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Baobaraffe",
       "title": "Dowsing Giraffe",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Dandylion": {
       "monsterKey": "Dandylion",
@@ -14089,7 +14351,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Dandylion",
       "title": "Feline Flower",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Goldstream": {
       "monsterKey": "Goldstream",
@@ -14200,7 +14464,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Gupphish",
       "title": "Steamy Goldfish",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Goldscale": {
       "monsterKey": "Goldscale",
@@ -14311,7 +14577,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Gupphire",
       "title": "Steamy Goldfish",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Goldcind": {
       "monsterKey": "Goldcind",
@@ -14426,7 +14694,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Golnagi",
       "title": "Steamy Goldfish",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Rootram": {
       "monsterKey": "Rootram",
@@ -14542,7 +14812,9 @@
       ],
       "tuxemonLink": "",
       "title": "Plated Rhino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Barkhide": {
       "monsterKey": "Barkhide",
@@ -14658,7 +14930,9 @@
       ],
       "tuxemonLink": "",
       "title": "Plated Rhino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Volcolt": {
       "monsterKey": "Volcolt",
@@ -14774,7 +15048,9 @@
       ],
       "tuxemonLink": "",
       "title": "Flaming Pony",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Volcavalry": {
       "monsterKey": "Volcavalry",
@@ -14890,7 +15166,9 @@
       ],
       "tuxemonLink": "",
       "title": "Flaming Unicorn",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Buzzbill": {
       "monsterKey": "Buzzbill",
@@ -15014,7 +15292,9 @@
       ],
       "tuxemonLink": "",
       "title": "Logger Platypus",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Ironbill": {
       "monsterKey": "Ironbill",
@@ -15138,7 +15418,9 @@
       ],
       "tuxemonLink": "",
       "title": "Logger Platypus",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "parroot": {
       "monsterKey": "parroot",
@@ -15242,7 +15524,9 @@
       ],
       "tuxemonLink": "",
       "title": "Leafy Parrot",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Parrolage": {
       "monsterKey": "Parrolage",
@@ -15346,7 +15630,9 @@
       ],
       "tuxemonLink": "",
       "title": "Leafy Parrot",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "sludguppy": {
       "monsterKey": "sludguppy",
@@ -15442,7 +15728,9 @@
       ],
       "tuxemonLink": "",
       "title": "Polluted Guppy",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Sludgudge": {
       "monsterKey": "Sludgudge",
@@ -15538,7 +15826,9 @@
       ],
       "tuxemonLink": "",
       "title": "Polluted Guppy",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "merguppy": {
       "monsterKey": "merguppy",
@@ -15646,7 +15936,9 @@
       ],
       "tuxemonLink": "",
       "title": "Fairy Guppy",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Muckmaid": {
       "monsterKey": "Muckmaid",
@@ -15754,7 +16046,9 @@
       ],
       "tuxemonLink": "",
       "title": "Fairy Guppy",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "dracicle": {
       "monsterKey": "dracicle",
@@ -15865,7 +16159,9 @@
       ],
       "tuxemonLink": "",
       "title": "Icicle Dino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Glacicle": {
       "monsterKey": "Glacicle",
@@ -15976,7 +16272,9 @@
       ],
       "tuxemonLink": "",
       "title": "Icicle Dino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Boreacicle": {
       "monsterKey": "Boreacicle",
@@ -16087,7 +16385,9 @@
       ],
       "tuxemonLink": "",
       "title": "Icicle Dino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Woolluff": {
       "monsterKey": "Woolluff",
@@ -16175,7 +16475,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Caper",
       "title": "Arctic Goat",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Crankus": {
       "monsterKey": "Crankus",
@@ -16263,7 +16565,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Crankus",
       "title": "Arctic Goat",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sootle": {
       "monsterKey": "Sootle",
@@ -16375,7 +16679,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Cobarett",
       "title": "Smog Snake",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Coalbra": {
       "monsterKey": "Coalbra",
@@ -16487,7 +16793,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Pythonova",
       "title": "Smoke Snake",
-      "license": "CC-BY-SA-4.0"
+      "license": "CC-BY-SA-4.0",
+      "isFirstStage": false,
+      "isFinalStage": false
     },
     "Pallos": {
       "monsterKey": "Pallos",
@@ -16575,7 +16883,9 @@
       ],
       "tuxemonLink": "",
       "title": "Shocking Manul",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Buzzolt": {
       "monsterKey": "Buzzolt",
@@ -16675,7 +16985,9 @@
       ],
       "tuxemonLink": "",
       "title": "Bolt Mosquito",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Skeeta": {
       "monsterKey": "Skeeta",
@@ -16775,7 +17087,9 @@
       ],
       "tuxemonLink": "",
       "title": "Bolt Mosquito",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Luchapede": {
       "monsterKey": "Luchapede",
@@ -16855,7 +17169,9 @@
       ],
       "tuxemonLink": "",
       "title": "Grappling Centipede",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Vampede": {
       "monsterKey": "Vampede",
@@ -16955,7 +17271,9 @@
       ],
       "tuxemonLink": "",
       "title": "Venom Bull",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Joltey": {
       "monsterKey": "Joltey",
@@ -17051,7 +17369,9 @@
       ],
       "tuxemonLink": "",
       "title": "Spark Roo",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Joltjab": {
       "monsterKey": "Joltjab",
@@ -17147,7 +17467,9 @@
       ],
       "tuxemonLink": "",
       "title": "Spark Roo",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Maceodon": {
       "monsterKey": "Maceodon",
@@ -17243,7 +17565,9 @@
       ],
       "tuxemonLink": "",
       "title": "Dino Mace",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Jocty": {
       "monsterKey": "Jocty",
@@ -17339,7 +17663,9 @@
       ],
       "tuxemonLink": "",
       "title": "Death Roo",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Shadowbox": {
       "monsterKey": "Shadowbox",
@@ -17431,7 +17757,9 @@
       ],
       "tuxemonLink": "",
       "title": "Death Roo",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Pengling": {
       "monsterKey": "Pengling",
@@ -17525,7 +17853,9 @@
       ],
       "tuxemonLink": "",
       "title": "Solitary Penguin",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Tideroy": {
       "monsterKey": "Tideroy",
@@ -17635,7 +17965,9 @@
       ],
       "tuxemonLink": "",
       "title": "Penguin Monk",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Darkroy": {
       "monsterKey": "Darkroy",
@@ -17729,7 +18061,9 @@
       ],
       "tuxemonLink": "",
       "title": "Solitary Penguin",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Brambush": {
       "monsterKey": "Brambush",
@@ -17833,7 +18167,9 @@
       ],
       "tuxemonLink": "",
       "title": "Bush Spider",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Finip": {
       "monsterKey": "Finip",
@@ -17921,7 +18257,9 @@
       ],
       "tuxemonLink": "",
       "title": "Dolphin Seal",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Leviatide": {
       "monsterKey": "Leviatide",
@@ -18009,7 +18347,9 @@
       ],
       "tuxemonLink": "",
       "title": "Shark Seal",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Frillbud": {
       "monsterKey": "Frillbud",
@@ -18117,7 +18457,9 @@
       ],
       "tuxemonLink": "",
       "title": "Floral Dino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Frondrake": {
       "monsterKey": "Frondrake",
@@ -18225,7 +18567,9 @@
       ],
       "tuxemonLink": "",
       "title": "Floral Dino",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Tarpup": {
       "monsterKey": "Tarpup",
@@ -18329,7 +18673,9 @@
       ],
       "tuxemonLink": "",
       "title": "Tar Croc",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Swampit": {
       "monsterKey": "Swampit",
@@ -18433,7 +18779,9 @@
       ],
       "tuxemonLink": "",
       "title": "Tar Croc",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Moonlarva": {
       "monsterKey": "Moonlarva",
@@ -18531,7 +18879,9 @@
       ],
       "tuxemonLink": "",
       "title": "Lunar Moth",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Moonarch": {
       "monsterKey": "Moonarch",
@@ -18629,7 +18979,9 @@
       ],
       "tuxemonLink": "",
       "title": "Lunar Moth",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Mothwick": {
       "monsterKey": "Mothwick",
@@ -18735,7 +19087,9 @@
       ],
       "tuxemonLink": "",
       "title": "Candle Moth",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sparkit": {
       "monsterKey": "Sparkit",
@@ -18831,7 +19185,9 @@
       ],
       "tuxemonLink": "",
       "title": "Sparking Tiger",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Stormane": {
       "monsterKey": "Stormane",
@@ -18931,7 +19287,9 @@
       ],
       "tuxemonLink": "",
       "title": "Sparking Tiger",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Orbacle": {
       "monsterKey": "Orbacle",
@@ -19023,7 +19381,9 @@
       ],
       "tuxemonLink": "",
       "title": "Fortune Dragon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Zenkong": {
       "monsterKey": "Zenkong",
@@ -19091,7 +19451,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mystic Monkey",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Axling": {
       "monsterKey": "Axling",
@@ -19199,7 +19561,9 @@
       ],
       "tuxemonLink": "",
       "title": "Axe Cassowary",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Axowarry": {
       "monsterKey": "Axowarry",
@@ -19307,7 +19671,9 @@
       ],
       "tuxemonLink": "",
       "title": "Axe Cassowary",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Gravadillo": {
       "monsterKey": "Gravadillo",
@@ -19403,7 +19769,9 @@
       ],
       "tuxemonLink": "",
       "title": "Telekinetic Armadillo",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Soarus": {
       "monsterKey": "Soarus",
@@ -19511,7 +19879,9 @@
       ],
       "tuxemonLink": "",
       "title": "Weather Dragon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Cloudrake": {
       "monsterKey": "Cloudrake",
@@ -19619,7 +19989,9 @@
       ],
       "tuxemonLink": "",
       "title": "Weather Dragon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Molehog": {
       "monsterKey": "Molehog",
@@ -19730,7 +20102,9 @@
       ],
       "tuxemonLink": "",
       "title": "Burrowing Hedgehog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Quilljet": {
       "monsterKey": "Quilljet",
@@ -19841,7 +20215,9 @@
       ],
       "tuxemonLink": "",
       "title": "Gliding Hedgehog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Drillzer": {
       "monsterKey": "Drillzer",
@@ -19964,7 +20340,9 @@
       ],
       "tuxemonLink": "",
       "title": "Brawny Hedgehog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Pinefawn": {
       "monsterKey": "Pinefawn",
@@ -20076,7 +20454,9 @@
       ],
       "tuxemonLink": "",
       "title": "Pine Reindeer",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Everhorn": {
       "monsterKey": "Everhorn",
@@ -20188,7 +20568,9 @@
       ],
       "tuxemonLink": "",
       "title": "Pine Reindeer",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Mammelt": {
       "monsterKey": "Mammelt",
@@ -20284,7 +20666,9 @@
       ],
       "tuxemonLink": "",
       "title": "Magma Mammoth",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Magmatusk": {
       "monsterKey": "Magmatusk",
@@ -20380,7 +20764,9 @@
       ],
       "tuxemonLink": "",
       "title": "Magma Mammoth",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Shivkit": {
       "monsterKey": "Shivkit",
@@ -20484,7 +20870,9 @@
       ],
       "tuxemonLink": "",
       "title": "Steel Sabretooth",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Saber": {
       "monsterKey": "Saber",
@@ -20588,7 +20976,9 @@
       ],
       "tuxemonLink": "",
       "title": "Steel Sabretooth",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Owlite": {
       "monsterKey": "Owlite",
@@ -20688,7 +21078,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mystic Owl",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Astraloon": {
       "monsterKey": "Astraloon",
@@ -20788,7 +21180,9 @@
       ],
       "tuxemonLink": "https://wiki.tuxemon.org/Corvix",
       "title": "Mystic Owl",
-      "license": "CC-BY-SA-3.0"
+      "license": "CC-BY-SA-3.0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Puffrog": {
       "monsterKey": "Puffrog",
@@ -20892,7 +21286,9 @@
       ],
       "tuxemonLink": "",
       "title": "Gas Frog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Croakloud": {
       "monsterKey": "Croakloud",
@@ -20996,7 +21392,9 @@
       ],
       "tuxemonLink": "",
       "title": "Gassy Frog",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Gnashy": {
       "monsterKey": "Gnashy",
@@ -21096,7 +21494,9 @@
       ],
       "tuxemonLink": "",
       "title": "Frosty Hyena",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Mangefrost": {
       "monsterKey": "Mangefrost",
@@ -21196,7 +21596,9 @@
       ],
       "tuxemonLink": "",
       "title": "Frosty Hyena",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Geknin": {
       "monsterKey": "Geknin",
@@ -21300,7 +21702,9 @@
       ],
       "tuxemonLink": "",
       "title": "Ninja Lizard",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Toxikage": {
       "monsterKey": "Toxikage",
@@ -21404,7 +21808,9 @@
       ],
       "tuxemonLink": "",
       "title": "Ninja Lizard",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Stego": {
       "monsterKey": "Stego",
@@ -21512,7 +21918,9 @@
       ],
       "tuxemonLink": "",
       "title": "Stormy Stegosaurus",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Nimbusaur": {
       "monsterKey": "Nimbusaur",
@@ -21620,7 +22028,9 @@
       ],
       "tuxemonLink": "",
       "title": "Stormy Stegosaurus",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Fuzzfly": {
       "monsterKey": "Fuzzfly",
@@ -21720,7 +22130,9 @@
       ],
       "tuxemonLink": "",
       "title": "Moth Dragon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Flutterwing": {
       "monsterKey": "Flutterwing",
@@ -21820,7 +22232,9 @@
       ],
       "tuxemonLink": "",
       "title": "Moth Dragon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Dreadguard": {
       "monsterKey": "Dreadguard",
@@ -21920,7 +22334,9 @@
       ],
       "tuxemonLink": "",
       "title": "Haunted Armor",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Squabbit": {
       "monsterKey": "Squabbit",
@@ -22028,7 +22444,9 @@
       ],
       "tuxemonLink": "",
       "title": "Soldier Bunny",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Legionhare": {
       "monsterKey": "Legionhare",
@@ -22136,7 +22554,9 @@
       ],
       "tuxemonLink": "",
       "title": "Soldier Bunny",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Barba": {
       "monsterKey": "Barba",
@@ -22240,7 +22660,9 @@
       ],
       "tuxemonLink": "",
       "title": "Barbed Manta",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Barbosa": {
       "monsterKey": "Barbosa",
@@ -22344,7 +22766,9 @@
       ],
       "tuxemonLink": "",
       "title": "Barbed Manta",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sancada": {
       "monsterKey": "Sancada",
@@ -22440,7 +22864,9 @@
       ],
       "tuxemonLink": "",
       "title": "Sand Cicada",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Scarabust": {
       "monsterKey": "Scarabust",
@@ -22536,7 +22962,9 @@
       ],
       "tuxemonLink": "",
       "title": "Sand Cicada",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Camdune": {
       "monsterKey": "Camdune",
@@ -22648,7 +23076,9 @@
       ],
       "tuxemonLink": "",
       "title": "Camel Mystic",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Camirage": {
       "monsterKey": "Camirage",
@@ -22760,7 +23190,9 @@
       ],
       "tuxemonLink": "",
       "title": "Camel Mystic",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Crustal": {
       "monsterKey": "Crustal",
@@ -22848,7 +23280,9 @@
       ],
       "tuxemonLink": "",
       "title": "Gem Hermit",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "cactyke": {
       "monsterKey": "cactyke",
@@ -22952,7 +23386,9 @@
       ],
       "tuxemonLink": "",
       "title": "Cactus Scorpion",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Scoprout": {
       "monsterKey": "Scoprout",
@@ -23056,7 +23492,9 @@
       ],
       "tuxemonLink": "",
       "title": "Cactus Scorpion",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Oranagi": {
       "monsterKey": "Oranagi",
@@ -23144,7 +23582,9 @@
       ],
       "tuxemonLink": "",
       "title": "Camel Mystic",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Hammerpult": {
       "monsterKey": "Hammerpult",
@@ -23256,7 +23696,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mountain Shark",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Landshark": {
       "monsterKey": "Landshark",
@@ -23368,7 +23810,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mountain Shark",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Ferralisk": {
       "monsterKey": "Ferralisk",
@@ -23476,7 +23920,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mechanical Worm",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Psyteor": {
       "monsterKey": "Psyteor",
@@ -23564,7 +24010,9 @@
       ],
       "tuxemonLink": "",
       "title": "Grazing Asteroid",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Porcelung": {
       "monsterKey": "Porcelung",
@@ -23660,7 +24108,9 @@
       ],
       "tuxemonLink": "",
       "title": "Pottery Dragon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Ceralung": {
       "monsterKey": "Ceralung",
@@ -23756,7 +24206,9 @@
       ],
       "tuxemonLink": "",
       "title": "Pottery Dragon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Gorgite": {
       "monsterKey": "Gorgite",
@@ -23856,7 +24308,9 @@
       ],
       "tuxemonLink": "",
       "title": "Statue Snake",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Veilora": {
       "monsterKey": "Veilora",
@@ -23956,7 +24410,9 @@
       ],
       "tuxemonLink": "",
       "title": "Statue Snake",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Belial": {
       "monsterKey": "Belial",
@@ -24060,7 +24516,9 @@
       ],
       "tuxemonLink": "",
       "title": "Gargoyle Imp",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Belgoyle": {
       "monsterKey": "Belgoyle",
@@ -24133,12 +24591,12 @@
         "height": 100.0,
         "nodes": [
           {
-            "key": "Barba",
+            "key": "Belial",
             "x": 100.0,
             "y": 50.0
           },
           {
-            "key": "Barbosa",
+            "key": "Belgoyle",
             "x": 300.0,
             "y": 50.0
           }
@@ -24164,7 +24622,9 @@
       ],
       "tuxemonLink": "",
       "title": "Gargoyle Imp",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Lupup": {
       "monsterKey": "Lupup",
@@ -24218,7 +24678,9 @@
       ],
       "tuxemonLink": "",
       "title": "Wolf Cub",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": false
     },
     "Buzzulf": {
       "monsterKey": "Buzzulf",
@@ -24289,7 +24751,9 @@
       ],
       "tuxemonLink": "",
       "title": "Drone Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Fangulf": {
       "monsterKey": "Fangulf",
@@ -24368,7 +24832,9 @@
       ],
       "tuxemonLink": "",
       "title": "Shark Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Blitzulf": {
       "monsterKey": "Blitzulf",
@@ -24455,7 +24921,9 @@
       ],
       "tuxemonLink": "",
       "title": "Blazing Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Ramulf": {
       "monsterKey": "Ramulf",
@@ -24526,7 +24994,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mountain Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Fenrulf": {
       "monsterKey": "Fenrulf",
@@ -24597,7 +25067,9 @@
       ],
       "tuxemonLink": "",
       "title": "Glacial Husky",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Brulf": {
       "monsterKey": "Brulf",
@@ -24672,7 +25144,9 @@
       ],
       "tuxemonLink": "",
       "title": "Lucha Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Cerbulf": {
       "monsterKey": "Cerbulf",
@@ -24739,7 +25213,9 @@
       ],
       "tuxemonLink": "",
       "title": "Corrupted Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sylvulf": {
       "monsterKey": "Sylvulf",
@@ -24830,7 +25306,9 @@
       ],
       "tuxemonLink": "",
       "title": "Guardian Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Raptulf": {
       "monsterKey": "Raptulf",
@@ -24913,7 +25391,9 @@
       ],
       "tuxemonLink": "",
       "title": "Raptor Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Mystikulf": {
       "monsterKey": "Mystikulf",
@@ -24976,7 +25456,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mystic Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Shibastion": {
       "monsterKey": "Shibastion",
@@ -25071,7 +25553,9 @@
       ],
       "tuxemonLink": "",
       "title": "Sentry Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Burrulf": {
       "monsterKey": "Burrulf",
@@ -25154,7 +25638,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mole Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sprulf": {
       "monsterKey": "Sprulf",
@@ -25221,7 +25707,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mushroom Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Serulph": {
       "monsterKey": "Serulph",
@@ -25296,7 +25784,9 @@
       ],
       "tuxemonLink": "",
       "title": "Angel Wolf",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": false,
+      "isFinalStage": true
     },
     "Sylphawn": {
       "monsterKey": "Sylphawn",
@@ -25400,7 +25890,9 @@
       ],
       "tuxemonLink": "",
       "title": "Forest Guardian",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Exadozer": {
       "monsterKey": "Exadozer",
@@ -25488,7 +25980,9 @@
       ],
       "tuxemonLink": "",
       "title": "Cave Dozer",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Pharubis": {
       "monsterKey": "Pharubis",
@@ -25584,7 +26078,9 @@
       ],
       "tuxemonLink": "",
       "title": "Desert Deity",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Corallian": {
       "monsterKey": "Corallian",
@@ -25660,7 +26156,9 @@
       ],
       "tuxemonLink": "",
       "title": "Reef Deity",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     },
     "Syberas": {
       "monsterKey": "Syberas",
@@ -25756,7 +26254,9 @@
       ],
       "tuxemonLink": "",
       "title": "Mechanical Weapon",
-      "license": "CC0"
+      "license": "CC0",
+      "isFirstStage": true,
+      "isFinalStage": true
     }
   },
   "abilities": {

@@ -30,6 +30,8 @@ export class Monster {
   contributors : { contributorKey: string, credit: string  }[];
   title : string;
   license : string;
+  isFirstStage : boolean;
+  isFinalStage : boolean;
 
   constructor(data: {
     monsterKey : string;
@@ -58,6 +60,8 @@ export class Monster {
     tuxemonLink : string,
     title: string,
     license : string;
+    isFirstStage : boolean;
+    isFinalStage : boolean;
   }) {
     this.monsterKey = data.monsterKey;
     this.monsterName = data.monsterName;
@@ -75,6 +79,8 @@ export class Monster {
     this.tuxemonLink = data.tuxemonLink;
     this.title = data.title;
     this.license = data.license;
+    this.isFinalStage = data.isFinalStage;
+    this.isFirstStage = data.isFirstStage;
   }
 
 

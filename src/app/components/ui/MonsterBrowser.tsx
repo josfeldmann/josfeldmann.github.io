@@ -54,17 +54,8 @@ const near = (a: number, b: number) => Math.abs(a - b) < 0.5;
  * count as both.
  */
 function getStageInfo(m: Monster): StageInfo {
-  const graph = m.evolutionGraph;
-  const node = graph?.nodes.find((n) => n.key === m.monsterKey);
-  if (!graph || !node) return { isStarter: true, isFullyEvolved: true };
-
-  const hasIncoming = graph.arrows.some(
-    (a) => near(a.endx, node.x) && near(a.endy, node.y)
-  );
-  const hasOutgoing = graph.arrows.some(
-    (a) => near(a.startx, node.x) && near(a.starty, node.y)
-  );
-  return { isStarter: !hasIncoming, isFullyEvolved: !hasOutgoing };
+  
+  return { isStarter: m.isFirstStage, isFullyEvolved: m.isFinalStage };
 }
 
 /* ------------------------------------------------------------------ */
