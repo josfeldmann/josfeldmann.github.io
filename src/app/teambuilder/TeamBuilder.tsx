@@ -331,6 +331,173 @@ function TeamSlot({
 }
 
 /* ------------------------------------------------------------------ */
+/* Weakness chart                                                      */
+/* ------------------------------------------------------------------ */
+
+type WeaknessRow = {
+  type: MonsterType;
+  /** Team members taking > 1× damage from this type, with their multiplier. */
+  weak: { monster: Monster; multiplier: number }[];
+};
+
+function TeamWeaknessChart({ team, db }: { team: Slot[]; db: MonsterDatabase }) {
+  const [active, setActive] = useState<string | null>(null);
+  const members = team.filter(Boolean).map((k) => db.getMonster(k as string));
+
+  const rows: WeaknessRow[] = useMemo(() => {
+    const typeOrder = db.getAllTypes();
+    return typeOrder
+      .map((type) => ({
+        type,
+        weak: members.flatMap((monster) => {
+          const r = monster.resistances.find((x) => x.type === type.key);
+          return r && r.resistance > 1 ? [{ monster, multiplier: r.resistance }] : [];
+        }),
+      }))
+      // Most-shared weaknesses first; ties keep the game's type order.
+      .sort((a, b) => b.weak.length - a.weak.length);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [db, team]);
+
+  const ticks = Array.from({ length: TEAM_SIZE + 1 }, (_, i) => i);
+  const LABEL_W = 92;
+  const VALUE_W = 64;
+
+  return (
+    <div
+      style={{
+        padding: 16,
+        border: "1px solid #ccc",
+        borderRadius: 8,
+        marginBottom: 16,
+      }}
+    >
+      <h5 style={{ marginBottom: 2 }}>Team Weaknesses</h5>
+      <p style={{ fontSize: 13, color: "#555", marginBottom: 12 }}>
+        How many of your {members.length} Novamon take extra damage from each type. Hover or tap a row to see who.
+      </p>
+
+      {members.length === 0 ? (
+        <p style={{ fontSize: 14, color: "#555", margin: 0 }}>Add Novamon to your team to see its weaknesses.</p>
+      ) : (
+        <div role="table" aria-label="Number of team members weak to each type">
+          {rows.map(({ type, weak }) => {
+            const count = weak.length;
+            const quad = weak.filter((w) => w.multiplier >= 4).length;
+            const isActive = active === type.key;
+            return (
+              <div key={type.key} role="row">
+                <div
+                  onMouseEnter={() => setActive(type.key)}
+                  onMouseLeave={() => setActive(null)}
+                  onClick={() => setActive(isActive ? null : type.key)}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 8,
+                    padding: "3px 4px",
+                    borderRadius: 4,
+                    cursor: count ? "pointer" : "default",
+                    background: isActive && count ? "rgba(0,0,0,0.05)" : "transparent",
+                    opacity: count ? 1 : 0.45,
+                  }}
+                >
+                  <div role="rowheader" style={{ width: LABEL_W, flexShrink: 0, fontSize: 13 }}>
+                    {type.name}
+                  </div>
+
+                  {/* Track with recessive gridlines at each team member */}
+                  <div style={{ position: "relative", flex: 1, height: 18 }}>
+                    {ticks.map((t) => (
+                      <div
+                        key={t}
+                        aria-hidden
+                        style={{
+                          position: "absolute",
+                          left: `${(t / TEAM_SIZE) * 100}%`,
+                          top: 0,
+                          bottom: 0,
+                          width: 1,
+                          background: t === 0 ? "#999" : "rgba(0,0,0,0.08)",
+                        }}
+                      />
+                    ))}
+                    {count > 0 && (
+                      <div
+                        aria-hidden
+                        style={{
+                          position: "absolute",
+                          left: 0,
+                          top: 2,
+                          bottom: 2,
+                          width: `${(count / TEAM_SIZE) * 100}%`,
+                          background: "#" + type.color,
+                          borderRadius: "0 4px 4px 0",
+                          transition: "width 0.25s",
+                        }}
+                      />
+                    )}
+                  </div>
+
+                  <div role="cell" style={{ width: VALUE_W, flexShrink: 0, fontSize: 13, textAlign: "right" }}>
+                    <strong>{count}</strong>
+                    {quad > 0 && <span style={{ color: "#555" }}> ({quad}× 4)</span>}
+                  </div>
+                </div>
+
+                {/* Who is weak (hover / tap) */}
+                {isActive && count > 0 && (
+                  <div
+                    style={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      gap: 6,
+                      padding: "4px 4px 8px",
+                      marginLeft: LABEL_W + 8,
+                      fontSize: 12,
+                      color: "#333",
+                    }}
+                  >
+                    {weak.map(({ monster, multiplier }, i) => (
+                      <span
+                        key={monster.monsterKey + i}
+                        style={{ border: "1px solid #ccc", borderRadius: 3, padding: "1px 6px", background: "white" }}
+                      >
+                        {monster.monsterName} <strong>{multiplier}×</strong>
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+
+          {/* Axis */}
+          <div style={{ display: "flex", gap: 8, padding: "2px 4px 0", fontSize: 11, color: "#777" }}>
+            <div style={{ width: LABEL_W, flexShrink: 0 }} />
+            <div style={{ position: "relative", flex: 1, height: 14 }}>
+              {ticks.map((t) => (
+                <span
+                  key={t}
+                  style={{
+                    position: "absolute",
+                    left: `${(t / TEAM_SIZE) * 100}%`,
+                    transform: "translateX(-50%)",
+                  }}
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+            <div style={{ width: VALUE_W, flexShrink: 0 }} />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
 /* Picker popup                                                        */
 /* ------------------------------------------------------------------ */
 
@@ -670,6 +837,10 @@ export default function TeamBuilder() {
           Click a slot to choose a Novamon. Lock a slot to keep it when generating; locked Novamon still count toward
           duplicate and rainbow checks. The page URL updates as you build, so you can copy it to share your team.
         </p>
+      </div>
+
+      <div style={{ marginTop: 16 }}>
+        <TeamWeaknessChart team={team} db={db} />
       </div>
 
       {pickerSlot !== null && (
