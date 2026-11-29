@@ -28052,37 +28052,37 @@
       "color": "B4202A",
       "key": "Attack",
       "name": "Attack",
-      "description": ""
+      "description": "Determines the power of physical attacks"
     },
     "Defense": {
       "color": "14A02E",
       "key": "Defense",
       "name": "Defense",
-      "description": ""
+      "description": "Determines defense from special attacks"
     },
     "HP": {
       "color": "E86A73",
       "key": "HP",
       "name": "HP",
-      "description": ""
+      "description": "Determines total hit points"
     },
-    "Special Attack": {
+    "SpecialAttack": {
       "color": "673480",
-      "key": "Special Attack",
+      "key": "SpecialAttack",
       "name": "Special Attack",
-      "description": ""
+      "description": "Determines the power of special attacks"
     },
-    "Special Defense": {
+    "SpecialDefense": {
       "color": "D9C041",
-      "key": "Special Defense",
+      "key": "SpecialDefense",
       "name": "Special Defense",
-      "description": ""
+      "description": "Determines defense from special attacks"
     },
     "Speed": {
       "color": "285CC4",
       "key": "Speed",
       "name": "Speed",
-      "description": ""
+      "description": "Determines who goes first each turn"
     }
   }
 }

@@ -51,11 +51,11 @@ export async function generateMetadata(
     };
   }
 
-  const title =  `${monster.monsterName} - ${monster.title} Novamon - | Novarangers`;
+  const title =  `${monster.monsterName} - ${monster.title} Novamon - | Novamon`;
   const description = MonsterDatabase.getInstance().getMetaDataDescription(monster);
   const keywords = MonsterDatabase.getInstance().getMetaDataKeywords(monster);
-  const siteName = "Novarangers"
-  const imagePath = `https://novarangers.com/data/Monster-Images/` + `${monster.monsterKey}.png`
+  const siteName = "Novamon"
+  const imagePath = `https://novamon.com/data/Monster-Images/` + `${monster.monsterKey}.png`
 
   return {
     title: title,

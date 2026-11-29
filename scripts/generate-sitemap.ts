@@ -4,7 +4,7 @@ import path from "node:path";
 
 
 
-const BASE_URL = "https://novarangers.com";
+const BASE_URL = "https://novamon.org";
 
 type SitemapUrl = {
   url: string;

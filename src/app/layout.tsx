@@ -6,7 +6,7 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://novarangers.com"),
+  metadataBase: new URL("https://novamon.com"),
 };
 
 export default function RootLayout({

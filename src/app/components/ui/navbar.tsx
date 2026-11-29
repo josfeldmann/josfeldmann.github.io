@@ -31,13 +31,13 @@ export default function NavBar() {
   return (
     <nav className={styles.nav}>
       <Link href="/index.html" className={styles.logo}>
-        Novarangers
+        Novamon
       </Link>
 
       
 
       <div className={styles.links}>
-        <Link href="/monsters.html">Novamon</Link>
+        <Link href="/monsters.html">Monsters</Link>
 
         <NavDropdown
           label="Game Data"
