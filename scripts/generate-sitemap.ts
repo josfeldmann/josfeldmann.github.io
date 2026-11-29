@@ -49,6 +49,7 @@ async function generateSitemap(): Promise<void> {
     { url: `${BASE_URL}/locations.html` },
     { url: `${BASE_URL}/items.html` },
     { url: `${BASE_URL}/stats.html` },
+    { url: `${BASE_URL}/teambuilder.html` },
   ];
 
   const monsterPages: SitemapUrl[] = monsters.map((monster) => ({

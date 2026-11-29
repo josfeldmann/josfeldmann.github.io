@@ -52,6 +52,19 @@ export default function NavBar() {
           ]}
         />
 
+
+        <NavDropdown
+          label="Tools"
+          links={[
+            
+            { href: "/teambuilder.html", name: "Team Builder" },
+            { href: "https://screensmith.itch.io/pokemon-style-map-generator", name: "Map Generator" },
+            { href: "https://screensmith.itch.io/pokemon-style-map-generator", name: "Map Generator" },
+            { href: "/attributions.html", name: "Large Image Viewer" },
+            
+          ]}
+        />
+
         <NavDropdown
           label="About"
           links={[
