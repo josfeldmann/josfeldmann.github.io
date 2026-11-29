@@ -59,8 +59,7 @@ export default function NavBar() {
             
             { href: "/teambuilder.html", name: "Team Builder" },
             { href: "https://screensmith.itch.io/pokemon-style-map-generator", name: "Map Generator" },
-            { href: "https://screensmith.itch.io/pokemon-style-map-generator", name: "Map Generator" },
-            { href: "/attributions.html", name: "Large Image Viewer" },
+            { href: "/image-viewer/index.html", name: "Large Map Viewer" },
             
           ]}
         />
