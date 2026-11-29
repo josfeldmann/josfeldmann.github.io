@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import { ReactNode } from "react";
+import { pageMetadata } from "./components/data/PageMetadata";
 import { MonsterDatabase } from "./components/data/MonsterDatabase";
 import DailyNovamon from "./components/ui/DailyNovamon";
 
@@ -132,6 +134,15 @@ function StatsBox() {
     </aside>
   );
 }
+
+export const metadata: Metadata = {
+  ...pageMetadata(
+    "Free-to-Use Creature Designs and Sprites",
+    "/",
+    "Novamon is a collection of free-to-use creature designs and sprites, with a full dex of monsters, moves, abilities, types, and more."
+  ),
+  title: { absolute: "Novamon - Free-to-Use Creature Designs and Sprites" },
+};
 
 export default function Home() {
   return (

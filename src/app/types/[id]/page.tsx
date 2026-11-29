@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import { Monster } from '../../components/data/Monster';
 import monsters from '../../../../public/data/monsters.json';
 import { notFound } from 'next/navigation';
@@ -20,6 +22,20 @@ export async function generateStaticParams() {
   }));
   
 
+}
+
+export async function generateMetadata(
+  { params }: { params: { id: string } }
+): Promise<Metadata> {
+  const x = MonsterDatabase.getInstance().getMonsterType(params.id);
+  if (!x) {
+    return { title: "Type Not Found | Novamon" };
+  }
+  return pageMetadata(
+    `${x.name} - Type`,
+    `/types/${x.key}.html`,
+    `${x.name} type Novamon, moves, and type matchups.`
+  );
 }
 
 // ✅ Your page component

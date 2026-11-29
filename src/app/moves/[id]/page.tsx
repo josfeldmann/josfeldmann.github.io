@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import { Monster } from '../../components/data/Monster';
 import monsters from '../../../../public/data/monsters.json';
 import { notFound } from 'next/navigation';
@@ -24,6 +26,20 @@ export async function generateStaticParams() {
 
 }
 
+
+export async function generateMetadata(
+  { params }: { params: { id: string } }
+): Promise<Metadata> {
+  const x = MonsterDatabase.getInstance().getMove(params.id);
+  if (!x) {
+    return { title: "Move Not Found | Novamon" };
+  }
+  return pageMetadata(
+    `${x.name} - Move`,
+    `/moves/${x.key}.html`,
+    `The ${x.name} move in Novamon and every Novamon that can learn it.`
+  );
+}
 
 // ✅ Your page component
 export default function AbilityPage({ params }: { params: { id: string } }) {

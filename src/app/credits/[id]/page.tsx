@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import { Monster } from '../../components/data/Monster';
 import monsters from '../../../../public/data/monsters.json';
 import { notFound } from 'next/navigation';
@@ -23,6 +25,20 @@ export async function generateStaticParams() {
 
 }
 
+
+export async function generateMetadata(
+  { params }: { params: { id: string } }
+): Promise<Metadata> {
+  const x = MonsterDatabase.getInstance().getContributor(params.id);
+  if (!x) {
+    return { title: "Contributor Not Found | Novamon" };
+  }
+  return pageMetadata(
+    `${x.contributorName} - Contributor`,
+    `/credits/${x.contributorKey}.html`,
+    `Novamon designs and sprites by ${x.contributorName}.`
+  );
+}
 
 // ✅ Your page component
 export default function LocationPage({ params }: { params: { id: string } }) {

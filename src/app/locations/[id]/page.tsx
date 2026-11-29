@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import { Monster } from '../../components/data/Monster';
 import monsters from '../../../../public/data/monsters.json';
 import { notFound } from 'next/navigation';
@@ -23,6 +25,20 @@ export async function generateStaticParams() {
 
 }
 
+
+export async function generateMetadata(
+  { params }: { params: { id: string } }
+): Promise<Metadata> {
+  const x = MonsterDatabase.getInstance().getLocation(params.id);
+  if (!x) {
+    return { title: "Location Not Found | Novamon" };
+  }
+  return pageMetadata(
+    `${x.name} - Location`,
+    `/locations/${x.key}.html`,
+    `Novamon found at ${x.name}.`
+  );
+}
 
 // ✅ Your page component
 export default function LocationPage({ params }: { params: { id: string } }) {

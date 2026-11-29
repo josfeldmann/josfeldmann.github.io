@@ -47,11 +47,11 @@ export async function generateMetadata(
   const canonicalPath = `/monsters/${monster.monsterKey}.html`
   if (!monster) {
     return {
-      title: "Monster Not Found " + params.id,
+      title: "Monster Not Found | Novamon",
     };
   }
 
-  const title =  `${monster.monsterName} - ${monster.title} Novamon - | Novamon`;
+  const title =  `${monster.monsterName} - ${monster.title} Novamon | Novamon`;
   const description = MonsterDatabase.getInstance().getMetaDataDescription(monster);
   const keywords = MonsterDatabase.getInstance().getMetaDataKeywords(monster);
   const siteName = "Novamon"

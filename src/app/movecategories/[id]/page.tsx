@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import { Monster } from '../../components/data/Monster';
 import monsters from '../../../../public/data/monsters.json';
 import { notFound } from 'next/navigation';
@@ -20,6 +22,20 @@ export async function generateStaticParams() {
   }));
   
 
+}
+
+export async function generateMetadata(
+  { params }: { params: { id: string } }
+): Promise<Metadata> {
+  const x = MonsterDatabase.getInstance().getMoveCategory(params.id);
+  if (!x) {
+    return { title: "Move Category Not Found | Novamon" };
+  }
+  return pageMetadata(
+    `${x.name} - Move Category`,
+    `/movecategories/${x.key}.html`,
+    `All Novamon moves in the ${x.name} category.`
+  );
 }
 
 // ✅ Your page component

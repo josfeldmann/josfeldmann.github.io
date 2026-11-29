@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import Image from "next/image";
 import styles from "./page.module.css";
 import Link from "next/link";
@@ -6,6 +8,12 @@ import { MonsterDatabase } from "../components/data/MonsterDatabase";
 import { SingleLineList } from "../components/ui/SingleLineList";
 import TypeButton from "../components/ui/TypeButton";
 import { Breadcrumbs } from "../components/ui/BreadCrumbs";
+
+export const metadata: Metadata = pageMetadata(
+  "Statuses",
+  "/status.html",
+  "All status conditions in Novamon."
+);
 
 export default function MoveCategoriesPage() {
 

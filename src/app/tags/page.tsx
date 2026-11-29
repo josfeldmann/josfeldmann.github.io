@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import Image from "next/image";
 import styles from "./page.module.css";
 import Link from "next/link";
@@ -8,6 +10,12 @@ import TypeButton from "../components/ui/TypeButton";
 import { Tag } from "../components/data/Tag";
 import { Breadcrumbs } from "../components/ui/BreadCrumbs";
 
+
+export const metadata: Metadata = pageMetadata(
+  "Tags",
+  "/tags.html",
+  "All move tags in Novamon."
+);
 
 export default function TagsPage() {
 

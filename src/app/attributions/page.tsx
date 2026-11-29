@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import { MonsterDatabase } from "../components/data/MonsterDatabase"
 import LicenseLink from "../components/ui/LicenseLink";
 import { SmallMonsterBadge } from "../components/ui/SmallMonsterBadge";
+
+export const metadata: Metadata = pageMetadata(
+  "Attributions",
+  "/attributions.html",
+  "Attributions and licenses for Novamon designs and sprites."
+);
 
 export default function AttributionsPage(){
 

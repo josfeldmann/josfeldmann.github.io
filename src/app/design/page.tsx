@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/app/components/data/PageMetadata";
 import Image from "next/image";
 import styles from "./page.module.css";
 import Link from "next/link";
+
+export const metadata: Metadata = pageMetadata(
+  "Design",
+  "/design.html",
+  "The game design and balance decisions behind Novamon."
+);
 
 export default function Design() {
   return (
